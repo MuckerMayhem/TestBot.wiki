@@ -48,21 +48,28 @@ ___
 **Arguments:** _None_  
 
 &nbsp;
+
 > ## !help
 **Usage:** !help [command]  
 **Description:** View list of commands or detailed description of a command.  
 **Arguments:**  
 _command_ - View detailed help of a specific command. Use the name of the command, not including the prefix (i.e. _help_, not _!help_)  
 
+&nbsp;
+
 > ## !leave
 **Usage:** !leave  
 **Description:** Make the bot leave its current voice channel, if it is in one.  
 **Arguments:** _None_  
 
+&nbsp;
+
 > ## !meme
 **Usage:** !meme  
 **Description:** Literally just sends a dat boi gif. _**O SHIT WADDUP!**_ *(But really, this command is kinda lame.)*  
 **Arguments:** _None_  
+
+&nbsp;
 
 > ## !prune
 **Usage:** !prune <"phrase"> [@user]  
@@ -71,12 +78,16 @@ _command_ - View detailed help of a specific command. Use the name of the comman
 _phrase_ - Messages matching this phrase will be deleted  
 _user_ - Only delete messages by this user  
 
+&nbsp;
+
 > ## !rabbit
 **Usage:** !rabbit <"message">  
 **Description:** Quickly send a link to your rabb.it room  
 **Arguments:**  
-_message_ - Message to send alongside the rabb.it link 
- 
+_message_ - Message to send alongside the rabb.it link  
+
+&nbsp;
+
 > ## !roll
 **Usage:** !roll [max|role]  
 **Description:** Roll a random number between 1-6, a random number up to your choicem, or a random user from a role  
@@ -84,7 +95,9 @@ _message_ - Message to send alongside the rabb.it link
 _max_ - Roll a number from 1-your number  
 _role_ - Roll a random user from a role  
 
-> ## !setting
+&nbsp;
+
+## !setting
 
 ## !sound
 
