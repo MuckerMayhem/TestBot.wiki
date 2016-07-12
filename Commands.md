@@ -97,9 +97,30 @@ ___
 
 &nbsp;
 
-## !setting
+> ## !setting  
+>>**Usage:**  
+!setting list  
+!setting \<setting name> \<value>  
+
+>&nbsp;
+>**Description:** Change your user settings. If you have access, server settings can also be changed.  
+See [[Settings]] for a list of user and server settings  
+>>**Arguments:**  
+>>list - List all settings that you can change  
+>>_setting name_ - Name of the setting to change
+>>_value_ - Value you want to set for the setting  
+
+&nbsp;
 
 ## !sound
+>**Usage:** !sound [sound] [times] [volume]  
+**Description:** Play a sound  
+>>**Arguments:**  
+>>_sound_ - Name of the sound to play. See [[Sounds]] for a list of sounds  
+>>_times_ - Times to play the sound  
+>>_volume_ - Volume to play the sound at (in percent.) Can range from 100-300. Defaults to 100%
+
+&nbsp;
 
 ## !test
 
