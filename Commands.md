@@ -52,8 +52,8 @@ ___
 > ## !help
 **Usage:** !help [command]  
 **Description:** View list of commands or detailed description of a command.  
-**Arguments:**  
-_command_ - View detailed help of a specific command. Use the name of the command, not including the prefix (i.e. _help_, not _!help_)  
+>>**Arguments:**  
+>>_command_ - View detailed help of a specific command. Use only the name (i.e. _help_, not _!help_)  
 
 &nbsp;
 
@@ -74,26 +74,26 @@ _command_ - View detailed help of a specific command. Use the name of the comman
 > ## !prune
 **Usage:** !prune <"phrase"> [@user]  
 **Description:** Delete messages matching a certain keyword or phrase.  
-**Arguments:**  
-_phrase_ - Messages matching this phrase will be deleted  
-_user_ - Only delete messages by this user  
+>>**Arguments:**  
+>>_phrase_ - Messages matching this phrase will be deleted  
+>>_user_ - Only delete messages by this user  
 
 &nbsp;
 
 > ## !rabbit
 **Usage:** !rabbit <"message">  
 **Description:** Quickly send a link to your rabb.it room  
-**Arguments:**  
-_message_ - Message to send alongside the rabb.it link  
+>>**Arguments:**  
+>>_message_ - Message to send alongside the rabb.it link  
 
 &nbsp;
 
 > ## !roll
 **Usage:** !roll [max|role]  
 **Description:** Roll a random number between 1-6, a random number up to your choicem, or a random user from a role  
-**Arguments:**
-_max_ - Roll a number from 1-your number  
-_role_ - Roll a random user from a role  
+>>**Arguments:**  
+>>_max_ - Roll a number from 1-your number  
+>>_role_ - Roll a random user from a role  
 
 &nbsp;
 
