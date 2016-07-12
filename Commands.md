@@ -90,7 +90,7 @@ ___
 
 > ## !roll
 **Usage:** !roll [max|role]  
-**Description:** Roll a random number between 1-6, a random number up to your choicem, or a random user from a role  
+**Description:** Roll a random number between 1-6, a random number up to your choice, or a random user from a role  
 >>**Arguments:**  
 >>_max_ - Roll a number from 1-your number  
 >>_role_ - Roll a random user from a role  
@@ -104,7 +104,7 @@ ___
 
 >&nbsp;
 >**Description:** Change your user settings. If you have access, server settings can also be changed.  
-See [[Settings]] for a list of user and server settings  
+>See [[Settings]] for a list of user and server settings  
 >>**Arguments:**  
 >>list - List all settings that you can change  
 >>_setting name_ - Name of the setting to change
