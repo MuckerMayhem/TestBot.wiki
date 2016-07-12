@@ -123,7 +123,29 @@ ___
 &nbsp;
 
 ## !test
+>**Usage:** !test [args...]  
+**Description:** This is a test command. Its only purpose is to send your arguments back to you. :dog:  
+**Arguments:** _Anything_  
+
+&nbsp;
 
 ## !type
+>**Usage:** !type <"message">  
+**Description:** Make the bot type a message in the current channel.  
+>>**Arguments:**  
+>>_message_ - Message that the bot will type  
+
+&nbsp;
 
 ## !waifu
+>>**Usage:**  
+!waifu list  
+!waifu \<add|remove> \<@user>  
+
+>&nbsp;
+>**Description:** Add, remove, or view your waifus  
+>>**Arguments:**  
+>>list - List everyone on your waifu list  
+>>_add_ - Add a user to your waifu list  
+>>_remove_ - Remove a user from your waifu list  
+>>_user_ - User to add/remove from your waifu list  
