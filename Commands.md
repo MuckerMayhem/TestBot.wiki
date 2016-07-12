@@ -118,7 +118,7 @@ ___
 >>**Arguments:**  
 >>_sound_ - Name of the sound to play. See [[Sounds]] for a list of sounds  
 >>_times_ - Times to play the sound  
->>_volume_ - Volume to play the sound at (in percent.) Can range from 100-300. Defaults to 100%
+>>_volume_ - Volume to play the sound at (in percent.) Can range from 0-300. Defaults to 100%
 
 &nbsp;
 
