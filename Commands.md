@@ -112,8 +112,8 @@ ___
 
 &nbsp;
 
-## !sound
->**Usage:** !sound [sound] [times] [volume]  
+> ## !sound
+**Usage:** !sound [sound] [times] [volume]  
 **Description:** Play a sound  
 >>**Arguments:**  
 >>_sound_ - Name of the sound to play. See [[Sounds]] for a list of sounds  
@@ -122,22 +122,22 @@ ___
 
 &nbsp;
 
-## !test
->**Usage:** !test [args...]  
+> ## !test
+**Usage:** !test [args...]  
 **Description:** This is a test command. Its only purpose is to send your arguments back to you. :dog:  
 **Arguments:** _Anything_  
 
 &nbsp;
 
-## !type
->**Usage:** !type <"message">  
+> ## !type
+**Usage:** !type <"message">  
 **Description:** Make the bot type a message in the current channel.  
 >>**Arguments:**  
 >>_message_ - Message that the bot will type  
 
 &nbsp;
 
-## !waifu
+> ## !waifu
 >>**Usage:**  
 !waifu list  
 !waifu \<add|remove> \<@user>  
