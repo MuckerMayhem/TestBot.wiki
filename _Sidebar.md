@@ -6,3 +6,4 @@
 [[Settings|Settings]]
 
 ## Customization
+[[Adding Functionality|Adding-Functionality]]
