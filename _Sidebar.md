@@ -1,1 +1,3 @@
-[[Test|Home]]
+## Help
+[[Commands|Commands]]  
+[[Sounds|Sounds]]
